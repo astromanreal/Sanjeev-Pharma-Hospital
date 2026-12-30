@@ -1,0 +1,6 @@
+{
+  "name": "Sanjeev Pharma & Hospital",
+  "description": "Multi-specialty hospital and 24/7 in-house pharmacy in Chirki, Giridih, Jharkhand providing emergency care, specialist OPD, diagnostics, and trusted medicines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
